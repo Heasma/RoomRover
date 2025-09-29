@@ -1,0 +1,120 @@
+<resources>
+    <!-- App Name -->
+    <string name="app_name">RoomRover</string>
+
+    <!-- Logo Page -->
+    <string name="logo_title">Welcome to RoomRover</string>
+    <string name="logo_subtitle">Find and Book Rooms Easily</string>
+
+    <!-- ChatBook -->
+    <string name="chat_book">ChatBook</string>
+    <string name="instantly">Instantly</string>
+    <string name="chat_book_desc">Connect with professionals instantly through our chat feature and book appointments seamlessly in real-time.</string>
+    <string name="get_started">Get Started</string>
+    <string name="instant_messaging">Instant messaging</string>
+    <string name="real_time_booking">Real-time booking</string>
+    <string name="instant_confirmation">Instant confirmation</string>
+
+    <!-- Find the Room -->
+    <string name="find_room_title">Find Verified Rooms Nearby</string>
+    <string name="find_room_desc">Discover trusted accommodations in your area with verified listings and real photos</string>
+
+    <!-- Location -->
+    <string name="location_title">Location</string>
+    <string name="location_desc">Your location services are switched off. Please enable location to help us serve you better.</string>
+
+    <!-- Login -->
+    <string name="login_title">Login</string>
+    <string name="email_hint">Email</string>
+    <string name="password_hint">Password</string>
+    <string name="forgot_password">Forgot your password?</string>
+    <string name="login_button">Login</string>
+    <string name="no_account">I don’t have an account</string>
+    <string name="create_now">Create now</string>
+
+    <!-- Signup -->
+    <string name="signup_title">SignUp</string>
+    <string name="name_hint">Name</string>
+    <string name="confirm_password_hint">Confirm Password</string>
+    <string name="agree_terms">I agree with the Terms of Service and Privacy Policy</string>
+    <string name="have_account">I have an account</string>
+    <string name="login_now">Login now</string>
+
+    <!-- Social Login -->
+    <string name="google">Google</string>
+    <string name="facebook">Facebook</string>
+
+    <!-- Home Screen -->
+    <string name="welcome">Hi, Heasma!</string>
+    <string name="find_perfect_room">Find your perfect room</string>
+    <string name="search_hint">Search location, university…</string>
+    <string name="book_now">Book Now</string>
+
+    <!-- Room Details -->
+    <string name="nizza_rooms">Nizza single rooms</string>
+    <string name="near_sliit">Near SLIIT Campus</string>
+    <string name="price_5000">Rs. 5000/mo</string>
+
+    <string name="uniro_apartment">Uniro Apartment</string>
+    <string name="metro_campus">Metro Campus Area</string>
+    <string name="price_7000">Rs. 7000/mo</string>
+
+    <string name="pearl_rooms">Pearl rooms</string>
+    <string name="sliit_campus">SLIIT Campus Area</string>
+    <string name="price_7500">Rs. 7500/mo</string>
+
+    <!-- Booking Screen -->
+    <string name="confirm_booking">Confirm Booking</string>
+    <string name="guest_information">Guest Information</string>
+    <string name="full_name">Full Name</string>
+    <string name="full_name_hint">Heasma Ravi</string>
+    <string name="booking_details">Booking Details</string>
+    <string name="check_in">Check-in\nSep 15, 2024</string>
+    <string name="check_out">Check-out\nJun 15, 2025</string>
+    <string name="duration">Duration\n9 months</string>
+    <string name="tenant">Tenant\n1 Student</string>
+
+    <!-- Confirmation Screen -->
+    <string name="booking_confirmed">Booking Confirmed!</string>
+    <string name="booking_success">Your room has been successfully booked</string>
+    <string name="payment_summary">Payment Summary</string>
+    <string name="monthly_rent">Monthly rent: Rs. 4500/month</string>
+    <string name="security_deposit">Security deposit: Rs. 10000</string>
+    <string name="booking_fee">Booking fee: Rs. 100</string>
+    <string name="total_paid">Total paid: Rs. 14600</string>
+    <string name="booking_id">Booking ID: #SH2024091501</string>
+    <string name="check_in_date">Sep 15, 2024</string>
+    <string name="check_out_date">Jun 15, 2026</string>
+    <string name="duration_period">2 Years</string>
+
+    <!-- Profile Screen -->
+    <string name="user_email">Heasma@gmail.com</string>
+    <string name="user_phone">0710034671</string>
+    <string name="user_address">Kandy road, Colombo 30200</string>
+
+    <string name="edit_profile">Edit profile information</string>
+    <string name="notifications">Notifications</string>
+    <string name="notifications_status">ON</string>
+    <string name="language">Language</string>
+    <string name="language_value">English</string>
+    <string name="security">Security</string>
+    <string name="theme">Theme</string>
+    <string name="theme_value">Light mode</string>
+    <string name="help_support">Help and Support</string>
+    <string name="contact_us">Contact us</string>
+    <string name="privacy_policy">Privacy policy</string>
+
+    <!-- Saved Rooms Screen -->
+    <string name="saved_rooms">Saved Rooms</string>
+
+    <!-- Format Strings for Dynamic Content -->
+    <string name="format_check_in">Check-in\n%s</string>
+    <string name="format_check_out">Check-out\n%s</string>
+    <string name="format_duration">Duration\n%s</string>
+    <string name="format_tenant">Tenant\n%s</string>
+    <string name="format_monthly_rent">Monthly rent: %s</string>
+    <string name="format_security_deposit">Security deposit: %s</string>
+    <string name="format_booking_fee">Booking fee: %s</string>
+    <string name="format_total_paid">Total paid: %s</string>
+    <string name="format_booking_id">Booking ID: %s</string>
+</resources>

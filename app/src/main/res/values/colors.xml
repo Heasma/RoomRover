@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors -->
+    <color name="primary_blue">#3D7EFF</color>
+    <color name="primary_blue_light">#3390F5</color>
+    <color name="primary_dark_blue">#2867F0</color>
+    <color name="primary_facebook_blue">#1578DC</color>
+    <color name="primary_light_blue">#2196F3</color>
+
+    <!-- Background Colors -->
+    <color name="background_white">#FFFFFF</color>
+    <color name="background_light_gray">#F2F0F0</color>
+    <color name="background_light">#F9F8F8</color>
+    <color name="background_light_2">#F9F7F7</color>
+    <color name="background_light_3">#F4F4F8</color>
+    <color name="background_light_4">#F6F3F3</color>
+    <color name="background_light_5">#F2EDED</color>
+    <color name="background_light_6">#F8F5F5</color>
+    <color name="background_light_7">#F9F4F4</color>
+    <color name="background_light_8">#FFFEFE</color>
+
+    <!-- Text Colors -->
+    <color name="text_black">#0F0F0F</color>
+    <color name="text_dark">#0D0D0D</color>
+    <color name="text_gray">#7D7979</color>
+    <color name="text_medium_gray">#6B6D6D</color>
+    <color name="text_light_gray">#A8A4A4</color>
+    <color name="text_darker_gray">#777777</color>
+
+    <!-- Button/Component Colors -->
+    <color name="button_gray">#D0CBCB</color>
+    <color name="button_light_gray">#A8A4A4</color>
+    <color name="button_blue">#3059F0</color>
+    <color name="button_light_blue">#077AD6</color>
+    <color name="button_dark_blue">#2167F3</color>
+
+    <!-- Status/Indicator Colors -->
+    <color name="indicator_active">#1578DC</color>
+    <color name="indicator_inactive">#A8A4A4</color>
+
+    <!-- Semantic Colors -->
+    <color name="price_blue">#3D7EFF</color>
+    <color name="success_green">#4CAF50</color>
+    <color name="warning_yellow">#FFC107</color>
+    <color name="error_red">#F44336</color>
+
+    <!-- Transparent Colors -->
+    <color name="transparent">#00000000</color>
+    <color name="white_transparent">#80FFFFFF</color>
+    <color name="black_transparent">#80000000</color>
+
+    <!-- Common Colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="gray">#808080</color>
+    <color name="light_gray">#D3D3D3</color>
+    <color name="dark_gray">#A9A9A9</color>
+</resources>
